@@ -27,7 +27,7 @@ Every week you add to one running learning doc. Copy [the template](templates/le
 - What I still do not understand
 - My plots and numbers
 
-This doc is what we discuss in the weekly meeting. It matters more than a polished result. If you use an AI tool for code, you still have to explain every line of your model and training loop in this doc in your own words.
+This doc is what we discuss in the weekly meeting. It matters more than a polished result. You must be able to explain every line of your model and training loop in this doc, in your own words.
 
 ## Weekly rhythm
 

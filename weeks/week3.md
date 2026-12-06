@@ -4,7 +4,7 @@ Goal: build a U-Net and find out why skip connections help.
 
 ## Concepts
 
-- [rupert ai: The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74)
+- [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74)
 - [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597) (optional paper; read the architecture figure first)
 - The same idea applied to airflow: [Deep Learning Methods for RANS Simulations of Airfoil Flows](https://arxiv.org/abs/1810.08217) (optional paper; this is where our dataset comes from)
 - Revisit [StatQuest: Bias and Variance](https://www.youtube.com/watch?v=EuBBz3bI-aA) when you look at overfitting

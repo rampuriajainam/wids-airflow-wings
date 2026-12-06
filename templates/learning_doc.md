@@ -22,5 +22,5 @@ Keep it short and rough. This is for you, not for marks. Add one section per wee
 **One thing I could now explain to a friend**
 -
 
-**Code I did not write myself** (if any), and my explanation of what it does line by line
+**Code I copied or adapted** (if any), and my line-by-line explanation of it
 -

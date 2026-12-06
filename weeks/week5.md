@@ -24,7 +24,7 @@ Honest negative results are welcome. A report where the FNO loses to the U-Net i
 
 ## Final deliverable
 
-- Report (PDF or Notion/Google Doc)
+- Report (PDF or Google Doc)
 - Cleaned code in a GitHub repo of yours
 - Your completed learning doc
 - A 5-minute demo in the last group meeting
