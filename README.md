@@ -18,20 +18,22 @@ Time: about 3 to 4 hours a week. Compute: a free Kaggle account (T4 GPU) is enou
 
 Details for each week are in the weeks folder: [week 1](weeks/week1.md), [week 2](weeks/week2.md), [week 3](weeks/week3.md), [week 4](weeks/week4.md), [week 5](weeks/week5.md).
 
-## The learning doc (important)
+## Your notes (important)
 
-Every week you add to one running learning doc. Copy [the template](templates/learning_doc.md). It is short and rough on purpose. Each week it has:
+Keep a running set of notes through the project, in whatever form you like: a doc, a notebook, or pen and paper. They are for you, so that months later you can come back and remember what you built and why.
+
+A [suggested template](templates/learning_doc.md) is there if you want a structure. You do not have to use it. Good notes usually have, each week:
 
 - What I did
 - What broke, and how I fixed it
 - What I still do not understand
 - My plots and numbers
 
-This doc is what we discuss in the weekly meeting. It matters more than a polished result. You must be able to explain every line of your model and training loop in this doc, in your own words.
+Bring them to the weekly meeting; that is what we talk about. You should be able to explain every line of your model and training loop in your own words.
 
 ## Weekly rhythm
 
-- One group meeting a week. Bring your learning doc.
+- One group meeting a week. Bring your notes.
 - Questions go in the group chat, not in DMs, so everyone sees the answer.
 - From 15 December to 3 January the mentor is away. Those weeks are self-paced: resources and deadlines are written in advance, and questions go in the group chat.
 

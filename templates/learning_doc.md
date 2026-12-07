@@ -1,9 +1,9 @@
-# My learning doc
+# My notes (suggested template)
 
 Name:
 Started:
 
-Keep it short and rough. This is for you, not for marks. Add one section per week.
+Optional. Use it, change it, or keep notes on paper instead. These are for you to look back on later, not for marks.
 
 ## Week N
 

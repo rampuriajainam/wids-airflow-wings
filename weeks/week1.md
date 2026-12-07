@@ -21,10 +21,10 @@ Optional:
 
 1. Set up a Kaggle notebook with the T4 GPU on. Check that `torch.cuda.is_available()` is True.
 2. Download the dataset with the helper script in utils and load it with the helper loader.
-3. Plot 5 samples: the 3 input channels and the 3 output channels. In your learning doc, write what each channel means and what you notice (where is pressure highest, where does the air slow down).
+3. Plot 5 samples: the 3 input channels and the 3 output channels. In your notes, write what each channel means and what you notice (where is pressure highest, where does the air slow down).
 4. Baseline: predict the average training output field for every input. Compute the relative L2 error with the helper metric. Every model you build must beat this number.
 
-## Deliverable (in your learning doc)
+## Deliverable (in your notes)
 
 - 5 sample plots with captions
 - Your baseline error per channel
