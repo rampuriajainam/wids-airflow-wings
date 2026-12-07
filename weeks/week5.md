@@ -9,7 +9,8 @@ Goal: find out which model works best on wing shapes it never saw, and write it 
 3. Plot the 3 worst test predictions of your best model. What is special about those wings?
 4. Run every model on inputs downsampled to 64 by 64. The FNO is supposed to handle a different grid size better. Does your result agree? Say what you did for the CNN and U-Net.
 5. Time one forward pass of each model on the GPU and compare with the hours a CFD run takes.
-6. Write the report.
+6. Train your final models with seeds 0, 1 and 2 if you have not already, and fill in your results CSV as described in the [study protocol](../PROTOCOL.md).
+7. Write the report.
 
 ## Report (2 pages)
 
@@ -27,9 +28,9 @@ A report where the FNO loses to the U-Net is fine if you explain it.
 - Report (PDF or Google Doc)
 - Your code in a GitHub repo of yours (including your week 4 model)
 - Your notes (shown in the meeting, not submitted)
+- Your results CSV, added to the results folder by pull request
 - A 5-minute demo in the last group meeting
 
 ## Optional
 
 - Look at the worst cases from step 3 across all models: do they all fail on the same wings?
-- Add error bars: train your best model with 3 different seeds

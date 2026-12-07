@@ -2,10 +2,11 @@
 
 Goal: this field is new and moving fast. This week you pick a model yourself and find out whether it beats the U-Net and the FNO.
 
+Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour training budget as everyone else.
+
 ## Rules (so everyone's results can be compared)
 
-- Same dataset, same train/validation/test split, same error metric
-- It must train on a free Kaggle T4
+- Everything in the [study protocol](../PROTOCOL.md): same data, split, metric and 1-hour T4 budget
 - Bring a one-paragraph proposal to the week 3 meeting: which model, why you think it might do well, and roughly how you will build it
 
 ## Suggested models

@@ -2,6 +2,8 @@
 
 Goal: train a plain CNN, turn it into a U-Net by adding skip connections, and see what changes.
 
+Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour training budget as everyone else.
+
 ## Watch
 
 - [StatQuest: Backpropagation Main Ideas](https://www.youtube.com/watch?v=IN2XmBhILt4)

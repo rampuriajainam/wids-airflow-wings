@@ -2,6 +2,8 @@
 
 Goal: train an FNO on the same data and compare it with your CNN and U-Net.
 
+Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour training budget as everyone else.
+
 ## Watch
 
 - [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U)
