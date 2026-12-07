@@ -37,7 +37,7 @@ This doc is what we discuss in the weekly meeting. It matters more than a polish
 
 ## Ground rules
 
-- Basic Python is enough to start. If you are new to NumPy or PyTorch, do the catch-up pack in [week 1](weeks/week1.md).
+- Basic Python is enough to start. If you are new to NumPy or PyTorch, do the catch-up list in [week 1](weeks/week1.md).
 - If you are already comfortable, skip the catch-up and go straight to the data.
 - Papers are optional. Reading them is good, and it is also fun. See [papers](resources/papers.md).
 - Report real numbers, including bad ones. A model that does not generalise is a result, not a failure.

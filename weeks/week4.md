@@ -1,38 +1,35 @@
 # Week 4: Fourier Neural Operator (FNO)
 
-Goal: train an FNO on the same data and understand how it differs from a CNN.
+Goal: train an FNO on the same data and compare it with your CNN and U-Net.
 
-## Concepts
+## Watch
 
 - [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U)
-- [Steve Brunton: The Discrete Fourier Transform (DFT)](https://www.youtube.com/watch?v=nl9TZanwbBk)
 - [Steve Brunton: Fourier Neural Operator (FNO)](https://www.youtube.com/watch?v=W8PybqAk6Ik)
-- [Yannic Kilcher: Fourier Neural Operator paper explained](https://www.youtube.com/watch?v=IaS72aHrJKE)
-- [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895) (optional paper)
-- [Fourier Neural Operators Explained: A Practical Perspective](https://arxiv.org/abs/2512.01421) (optional, readable)
 
-Short version: a CNN looks at small patches. An FNO transforms the field to frequencies, mixes a limited number of low frequencies with learned weights, then transforms back, so every layer sees the whole domain at once.
+Optional:
+- [Fourier Neural Operator for Parametric PDEs](https://arxiv.org/abs/2010.08895) (the original paper)
+
+The idea in one line: a CNN layer looks at a small patch; an FNO layer converts the whole field into frequencies, keeps only the low ones, multiplies them by learned weights and converts back, so each layer sees the whole field at once.
 
 ## Library
 
-We use the [neuraloperator library](https://github.com/neuraloperator/neuraloperator) ([docs](https://neuraloperator.github.io/dev/index.html)). Install with `pip install neuraloperator` (on Kaggle, turn internet on).
+Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperator) (`pip install neuraloperator`, turn internet on in Kaggle). You do not write the FNO layers yourself.
 
 ## Tasks
 
-1. Read the library quickstart and run the FNO on a tiny example so you know the arguments: `n_modes`, `hidden_channels`, `in_channels`, `out_channels`.
-2. Train an FNO on our data with the same split and metric as before. Your own training loop is preferred. The library trainer is allowed, but then explain what it does.
-3. The FFT assumes the field repeats at the edges. Our wing flow does not. Try padding the field and note whether it changes the error.
-4. Ablation: train with n_modes of 8, 16 and 32. Plot error against modes. Why would too few modes hurt near the wing?
-5. Add FNO to your comparison table next to the CNN and U-Net.
-6. Plot prediction vs truth vs error for the same 3 samples.
+1. Run the library quickstart on a tiny example so you know the main arguments: `n_modes`, `hidden_channels`, `in_channels`, `out_channels`.
+2. Train an FNO on our data with your own training loop, same split and metric as before.
+3. Train it twice: with 8 modes and with 16 modes. Which is better?
+4. Add the FNO to your comparison table.
+5. Plot prediction vs truth vs error for the same 3 samples.
 
 ## Deliverable
 
-- Table with 4 or more models: CNN, U-Net, U-Net no skips, FNO (and modes variants)
-- A plot of error vs number of modes
-- One paragraph: in your own words, why does the FFT need a regular grid, and why is a wing a problem for that?
+- Updated table: CNN, U-Net, U-Net without skips, FNO
+- In your own words: how is an FNO layer different from a convolution layer?
 
-## Optional stretch
+## Optional
 
-- Write your own spectral convolution layer instead of using the library layer
-- Read [Geo-FNO](https://arxiv.org/abs/2207.05209), which handles irregular geometries
+- Try more modes (32) and plot error vs modes
+- Pad the field before the FNO (the Fourier transform assumes the field wraps around at the edges) and see if the error changes
