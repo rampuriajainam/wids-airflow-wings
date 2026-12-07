@@ -1,35 +1,36 @@
-# Week 4: Fourier Neural Operator (FNO)
+# Week 4: Your own model
 
-Goal: train an FNO on the same data and compare it with your CNN and U-Net.
+Goal: this field is new and moving fast. This week you pick a model yourself and find out whether it beats the U-Net and the FNO.
 
-## Watch
+## Rules (so everyone's results can be compared)
 
-- [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U)
-- [Steve Brunton: Fourier Neural Operator (FNO)](https://www.youtube.com/watch?v=W8PybqAk6Ik)
+- Same dataset, same train/validation/test split, same error metric
+- It must train on a free Kaggle T4
+- Bring a one-paragraph proposal to the week 3 meeting: which model, why you think it might do well, and roughly how you will build it
 
-Optional:
-- [Fourier Neural Operator for Parametric PDEs](https://arxiv.org/abs/2010.08895) (the original paper)
+## Suggested models
 
-The idea in one line: a CNN layer looks at a small patch; an FNO layer converts the whole field into frequencies, keeps only the low ones, multiplies them by learned weights and converts back, so each layer sees the whole field at once.
+Pick one of these, or propose your own.
 
-## Library
+| Model | Difficulty | Where to start |
+|---|---|---|
+| Tensorized FNO (TFNO) | Easy | Already in the neuraloperator library (`TFNO`); a lighter FNO |
+| U-shaped neural operator (UNO) | Easy to medium | In the library (`UNO`); a U-Net made of FNO layers. [Paper](https://arxiv.org/abs/2204.11127) |
+| U-Net with a better loss | Easy to medium | Weight the error near the wing more, or add a simple physics term |
+| Attention U-Net | Medium | Your week 2 U-Net plus attention gates on the skips. [Paper](https://arxiv.org/abs/1804.03999) |
+| DeepONet | Medium | Write it yourself. [Steve Brunton: DeepONet](https://www.youtube.com/watch?v=CDCyOHXDRcI), [paper](https://arxiv.org/abs/1910.03193) |
+| Small vision transformer | Hard | Cut the field into patches and use transformer layers. [StatQuest: Transformer Neural Networks](https://www.youtube.com/watch?v=zxQyTK8quyY), [ViT paper](https://arxiv.org/abs/2010.11929) |
+| Your own idea | Any | Anything you found in a paper or video, if it fits the rules |
 
-Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperator) (`pip install neuraloperator`, turn internet on in Kaggle). You do not write the FNO layers yourself.
+If you are short on time this week, TFNO or the better-loss U-Net are fine choices.
 
 ## Tasks
 
-1. Run the library quickstart on a tiny example so you know the main arguments: `n_modes`, `hidden_channels`, `in_channels`, `out_channels`.
-2. Train an FNO on our data with your own training loop, same split and metric as before.
-3. Train it twice: with 8 modes and with 16 modes. Which is better?
-4. Add the FNO to your comparison table.
-5. Plot prediction vs truth vs error for the same 3 samples.
+1. Build and train your model.
+2. Add it to the comparison table.
+3. Plot prediction vs truth vs error for the same 3 samples.
 
 ## Deliverable
 
-- Updated table: CNN, U-Net, U-Net without skips, FNO
-- In your own words: how is an FNO layer different from a convolution layer?
-
-## Optional
-
-- Try more modes (32) and plot error vs modes
-- Pad the field before the FNO (the Fourier transform assumes the field wraps around at the edges) and see if the error changes
+- Updated table with your model
+- In your own words: how does your model work, and did it beat the U-Net and FNO? If not, your best guess why.

@@ -7,9 +7,9 @@ Each week's page lists what to watch. This is the full list in one place. StatQu
 | Week | Watch |
 |---|---|
 | 1 | [StatQuest: The Essential Main Ideas of Neural Networks](https://www.youtube.com/watch?v=CqOfi41LfDw) |
-| 2 | [StatQuest: Backpropagation Main Ideas](https://www.youtube.com/watch?v=IN2XmBhILt4), [StatQuest: Image Classification with CNNs](https://www.youtube.com/watch?v=HGwBXDKFk9I) |
-| 3 | [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74) (StatQuest has no U-Net video) |
-| 4 | [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U), [Steve Brunton: Fourier Neural Operator](https://www.youtube.com/watch?v=W8PybqAk6Ik) |
+| 2 | [StatQuest: Backpropagation Main Ideas](https://www.youtube.com/watch?v=IN2XmBhILt4), [StatQuest: Image Classification with CNNs](https://www.youtube.com/watch?v=HGwBXDKFk9I), [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74) (StatQuest has no U-Net video) |
+| 3 | [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U), [Steve Brunton: Fourier Neural Operator](https://www.youtube.com/watch?v=W8PybqAk6Ik) |
+| 4 | Depends on your model: see the table in [week 4](../weeks/week4.md) |
 
 ## Optional
 

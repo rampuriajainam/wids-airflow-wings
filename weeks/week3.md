@@ -1,24 +1,39 @@
-# Week 3: U-Net
+# Week 3: Fourier Neural Operator (FNO)
 
-Goal: build a U-Net and see why skip connections help.
+Goal: train an FNO on the same data and compare it with your CNN and U-Net.
 
 ## Watch
 
-- [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74)
+- [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U)
+- [Steve Brunton: Fourier Neural Operator (FNO)](https://www.youtube.com/watch?v=W8PybqAk6Ik)
 
 Optional:
-- [Deep Learning Methods for RANS Simulations of Airfoil Flows](https://arxiv.org/abs/1810.08217) (paper; a U-Net on exactly our dataset)
+- [Fourier Neural Operator for Parametric PDEs](https://arxiv.org/abs/2010.08895) (the original paper)
+
+The idea in one line: a CNN layer looks at a small patch; an FNO layer converts the whole field into frequencies, keeps only the low ones, multiplies them by learned weights and converts back, so each layer sees the whole field at once.
+
+## Library
+
+Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperator) (`pip install neuraloperator`, turn internet on in Kaggle). You do not write the FNO layers yourself.
 
 ## Tasks
 
-1. Build a U-Net: your week 2 encoder and decoder, plus skip connections that copy encoder features to the decoder at the same size.
-2. Train it with the same data, loss and settings as your CNN, so the comparison is fair.
-3. Remove the skip connections (everything else the same) and train again.
-4. Compare the three: CNN, U-Net, U-Net without skips. Count the parameters of each.
-5. Plot prediction vs truth vs error for the same 3 samples as last week.
+1. Run the library quickstart on a tiny example so you know the main arguments: `n_modes`, `hidden_channels`, `in_channels`, `out_channels`.
+2. Train an FNO on our data with your own training loop, same split and metric as before.
+3. Train it twice: with 8 modes and with 16 modes. Which is better?
+4. Add the FNO to your comparison table.
+5. Plot prediction vs truth vs error for the same 3 samples.
 
 ## Deliverable
 
-- A table: model, parameters, validation error per channel
-- Prediction plots
-- Two or three sentences, in your own words, on what the skip connections do
+- Updated table: baseline, CNN, U-Net, FNO
+- In your own words: how is an FNO layer different from a convolution layer?
+
+## Also this week: pick your week 4 model
+
+Read [week 4](week4.md) and choose a model. Bring your choice (one paragraph) to the meeting.
+
+## Optional
+
+- Try more modes (32) and plot error vs modes
+- Pad the field before the FNO (the Fourier transform assumes the field wraps around at the edges) and see if the error changes

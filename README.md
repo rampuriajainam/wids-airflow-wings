@@ -2,7 +2,7 @@
 
 WiDS 6.0, Analytics Club, IIT Bombay. A 5-week guided project.
 
-You will train models that take a wing (airfoil) shape and predict the airflow around it: pressure and the two velocity components. You start with a simple baseline, build a CNN, then a U-Net, then a Fourier Neural Operator (FNO). In the last week you test whether your models still work on wing shapes they never saw in training.
+You will train models that take a wing (airfoil) shape and predict the airflow around it: pressure and the two velocity components. You start with a simple baseline, build a CNN and a U-Net, then a Fourier Neural Operator (FNO), and then a model of your own choice. In the last week you test whether your models still work on wing shapes they never saw in training.
 
 Time: about 3 to 4 hours a week. Compute: a free Kaggle account (T4 GPU) is enough.
 
@@ -11,9 +11,9 @@ Time: about 3 to 4 hours a week. Compute: a free Kaggle account (T4 GPU) is enou
 | Week | Topic | You finish with |
 |---|---|---|
 | 1 | Setup, the data, a baseline | Plots of the data and a baseline error number |
-| 2 | A plain CNN | Your first real model beating the baseline |
-| 3 | U-Net | A U-Net, and a test of what skip connections do |
-| 4 | Fourier Neural Operator | An FNO, and a test of how many Fourier modes it needs |
+| 2 | CNN and U-Net | Both models, and what skip connections change |
+| 3 | Fourier Neural Operator | An FNO compared with your CNN and U-Net |
+| 4 | Your own model | A model you chose, tested against the others |
 | 5 | Unseen wings, comparison, report | A 2-page report comparing all models |
 
 Details for each week are in the weeks folder: [week 1](weeks/week1.md), [week 2](weeks/week2.md), [week 3](weeks/week3.md), [week 4](weeks/week4.md), [week 5](weeks/week5.md).
