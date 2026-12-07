@@ -4,7 +4,7 @@ WiDS 6.0, Analytics Club, IIT Bombay. A 5-week guided project.
 
 You will train models that take a wing (airfoil) shape and predict the airflow around it: pressure and the two velocity components. You start with a simple baseline, build a CNN and a U-Net, then a Fourier Neural Operator (FNO), and then a model of your own choice. In the last week you test whether your models still work on wing shapes they never saw in training.
 
-Time: about 3 to 4 hours a week. Compute: a free Kaggle account (T4 GPU) is enough.
+Time: about 4 to 6 hours a week for the main tasks. The optional parts can take as much more as you like. Compute: a free Kaggle account (T4 GPU) is enough.
 
 ## How the 5 weeks go
 

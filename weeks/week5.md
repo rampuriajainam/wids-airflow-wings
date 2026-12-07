@@ -7,7 +7,9 @@ Goal: find out which model works best on wing shapes it never saw, and write it 
 1. Evaluate every model on the test set: wing shapes never seen in training. Report the error per channel.
 2. Compare validation error with test error for each model. Which one gets worse the most?
 3. Plot the 3 worst test predictions of your best model. What is special about those wings?
-4. Write the report.
+4. Run every model on inputs downsampled to 64 by 64. The FNO is supposed to handle a different grid size better. Does your result agree? Say what you did for the CNN and U-Net.
+5. Time one forward pass of each model on the GPU and compare with the hours a CFD run takes.
+6. Write the report.
 
 ## Report (2 pages)
 
@@ -29,5 +31,5 @@ A report where the FNO loses to the U-Net is fine if you explain it.
 
 ## Optional
 
-- Time one forward pass of each model and compare with the hours a CFD run takes
-- Run the models on 64 by 64 inputs: the FNO is supposed to handle a different grid size better
+- Look at the worst cases from step 3 across all models: do they all fail on the same wings?
+- Add error bars: train your best model with 3 different seeds

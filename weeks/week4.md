@@ -24,11 +24,16 @@ Pick one of these, or propose your own.
 
 If you are short on time this week, TFNO or the better-loss U-Net are fine choices.
 
+Optional background:
+- [Steve Brunton: Physics Informed Neural Networks](https://www.youtube.com/watch?v=-zrY7P2dVC4) (for the physics-loss idea)
+- [AirfRANS](https://github.com/Extrality/AirfRANS) ([paper](https://arxiv.org/abs/2212.07564)): a larger, harder airfoil dataset on irregular meshes, if you want a real challenge
+
 ## Tasks
 
 1. Build and train your model.
 2. Add it to the comparison table.
 3. Plot prediction vs truth vs error for the same 3 samples.
+4. Change one thing in your model (size, a layer, the loss) and train again, so you know which part matters.
 
 ## Deliverable
 

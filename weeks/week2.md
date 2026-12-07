@@ -11,6 +11,13 @@ Goal: train a plain CNN, turn it into a U-Net by adding skip connections, and se
 Optional:
 - [StatQuest: Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8)
 - [Deep Learning Methods for RANS Simulations of Airfoil Flows](https://arxiv.org/abs/1810.08217) (paper; a U-Net on exactly our dataset)
+- [StatQuest: Backpropagation Details Pt. 1](https://www.youtube.com/watch?v=iyn2zdALii8)
+- [StatQuest: ReLU In Action](https://www.youtube.com/watch?v=68BZ5f7P94E)
+- [StatQuest: Introduction to Coding Neural Networks with PyTorch and Lightning](https://www.youtube.com/watch?v=khMzi6xPbuM)
+- [IBM Technology: What are Convolutional Neural Networks?](https://www.youtube.com/watch?v=QzY57FaENXg)
+- [3Blue1Brown: But what is a convolution?](https://www.youtube.com/watch?v=KuXjwB4LzSA)
+- [Steve Brunton: Neural Network Architectures and Deep Learning](https://www.youtube.com/watch?v=oJNHXPs0XDk)
+- [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597) (the original U-Net paper)
 
 ## Part A: CNN
 
@@ -18,16 +25,18 @@ Optional:
 2. Write your own training loop: forward pass, loss, backward pass, optimiser step, validation each epoch.
 3. First overfit one batch of 8 samples until the loss is almost zero. If it cannot, there is a bug. Then train on everything.
 4. Plot training and validation loss, and compare the validation error with your week 1 baseline.
+5. Train once with L1 loss and once with MSE loss. Which gives the lower error, and on which channel?
 
 ## Part B: U-Net
 
-5. Add skip connections that copy encoder features to the decoder at the same size. That is a U-Net.
-6. Train it with exactly the same data, loss and settings as the CNN, so the comparison is fair.
-7. Plot prediction vs truth vs error for the same 3 samples for both models (the helper plot does this).
+6. Add skip connections that copy encoder features to the decoder at the same size. That is a U-Net.
+7. Train it with exactly the same data, loss and settings as the CNN, so the comparison is fair.
+8. Then remove the skips again from the U-Net (keep everything else) to check that the skips are what made the difference.
+9. Plot prediction vs truth vs error for the same 3 samples for both models (the helper plot does this).
 
 ## Deliverable
 
-- A table: model, number of parameters, validation error per channel (baseline, CNN, U-Net)
+- A table: model, number of parameters, validation error per channel (baseline, CNN with L1 and MSE, U-Net, U-Net without skips)
 - Loss curves and prediction plots
 - Two or three sentences, in your own words: what do the skip connections do, and where is the error largest (look near the wing)?
 
