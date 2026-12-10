@@ -8,16 +8,16 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour train
 
 - [StatQuest: Backpropagation Main Ideas](https://www.youtube.com/watch?v=IN2XmBhILt4)
 - [StatQuest: Image Classification with Convolutional Neural Networks](https://www.youtube.com/watch?v=HGwBXDKFk9I)
-- [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74) (StatQuest has no U-Net video)
+- [The U-Net explained in 10 minutes](https://www.youtube.com/watch?v=NhdzGfB1q74)
+- [StatQuest: Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8)
+- [3Blue1Brown: But what is a convolution?](https://www.youtube.com/watch?v=KuXjwB4LzSA)
+- [IBM Technology: What are Convolutional Neural Networks?](https://www.youtube.com/watch?v=QzY57FaENXg)
 
 Optional:
-- [StatQuest: Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8)
 - [Deep Learning Methods for RANS Simulations of Airfoil Flows](https://arxiv.org/abs/1810.08217) (paper; a U-Net on exactly our dataset)
 - [StatQuest: Backpropagation Details Pt. 1](https://www.youtube.com/watch?v=iyn2zdALii8)
 - [StatQuest: ReLU In Action](https://www.youtube.com/watch?v=68BZ5f7P94E)
 - [StatQuest: Introduction to Coding Neural Networks with PyTorch and Lightning](https://www.youtube.com/watch?v=khMzi6xPbuM)
-- [IBM Technology: What are Convolutional Neural Networks?](https://www.youtube.com/watch?v=QzY57FaENXg)
-- [3Blue1Brown: But what is a convolution?](https://www.youtube.com/watch?v=KuXjwB4LzSA)
 - [Steve Brunton: Neural Network Architectures and Deep Learning](https://www.youtube.com/watch?v=oJNHXPs0XDk)
 - [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597) (the original U-Net paper)
 
@@ -41,6 +41,9 @@ Optional:
 - A table: model, number of parameters, validation error per channel (baseline, CNN with L1 and MSE, U-Net, U-Net without skips)
 - Loss curves and prediction plots
 - Two or three sentences, in your own words: what do the skip connections do, and where is the error largest (look near the wing)?
+
+## Submit
+- Upload your notebook to your fork as `notebooks/week2.ipynb` (download it from Kaggle, then on GitHub: Add file, Upload files)
 
 ## Stuck?
 

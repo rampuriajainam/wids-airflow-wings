@@ -26,8 +26,7 @@ A report where the FNO loses to the U-Net is fine if you explain it.
 ## Final deliverable
 
 - Report (PDF or Google Doc)
-- Your code in a GitHub repo of yours (including your week 4 model)
-- Your notes (for you, not submitted)
+- Your week 5 notebook in your fork as `notebooks/week5.ipynb`, and the report in your fork too
 - Your results CSV, added to the results folder by pull request
 
 ## Optional

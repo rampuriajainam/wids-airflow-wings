@@ -7,14 +7,13 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour train
 ## Watch
 
 - [Steve Brunton: The Fourier Transform](https://www.youtube.com/watch?v=jVYs-GTqm5U)
+- [3Blue1Brown: But what is the Fourier Transform?](https://www.youtube.com/watch?v=spUNpyF58BY)
+- [Steve Brunton: The Discrete Fourier Transform (DFT)](https://www.youtube.com/watch?v=nl9TZanwbBk)
 - [Steve Brunton: Fourier Neural Operator (FNO)](https://www.youtube.com/watch?v=W8PybqAk6Ik)
+- [Yannic Kilcher: Fourier Neural Operator paper explained](https://www.youtube.com/watch?v=IaS72aHrJKE)
 
 Optional:
 - [Fourier Neural Operator for Parametric PDEs](https://arxiv.org/abs/2010.08895) (the original paper)
-- [Steve Brunton: The Discrete Fourier Transform (DFT)](https://www.youtube.com/watch?v=nl9TZanwbBk)
-- [3Blue1Brown: But what is the Fourier Transform?](https://www.youtube.com/watch?v=spUNpyF58BY)
-- [Yannic Kilcher: Fourier Neural Operator paper explained](https://www.youtube.com/watch?v=IaS72aHrJKE)
-- [BYU FLOW Lab: Neural Operators, FNO and DeepONet](https://www.youtube.com/watch?v=COEItKEZ-is)
 - [Fourier Neural Operators Explained: A Practical Perspective](https://arxiv.org/abs/2512.01421) (paper, friendlier than the original)
 - [neuraloperator docs](https://neuraloperator.github.io/dev/index.html)
 
@@ -38,6 +37,9 @@ Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperato
 - Updated table: baseline, CNN, U-Net, FNO (each modes setting, with and without padding)
 - A plot of error vs number of modes
 - In your own words: how is an FNO layer different from a convolution layer?
+
+## Submit
+- Upload your notebook to your fork as `notebooks/week3.ipynb` (download it from Kaggle, then on GitHub: Add file, Upload files)
 
 ## Also this week: pick your week 4 model
 

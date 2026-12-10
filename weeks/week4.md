@@ -9,6 +9,14 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour train
 - Everything in the [study protocol](../PROTOCOL.md): same data, split, metric and 1-hour T4 budget
 - Write a one-paragraph proposal before week 4 starts: which model, why you think it might do well, and roughly how you will build it
 
+## Watch
+
+- [Steve Brunton: Physics Informed Machine Learning, high-level overview](https://www.youtube.com/watch?v=JoFW2uSd3Uo)
+- [Steve Brunton: Deep Operator Networks (DeepONet)](https://www.youtube.com/watch?v=CDCyOHXDRcI)
+- [BYU FLOW Lab: Neural Operators, FNO and DeepONet](https://www.youtube.com/watch?v=COEItKEZ-is)
+
+Plus the video or paper for the model you pick (linked in the table below).
+
 ## Suggested models
 
 Pick one of these, or propose your own.
@@ -40,3 +48,4 @@ Optional background:
 
 - Updated table with your model
 - In your own words: how does your model work, and did it beat the U-Net and FNO? If not, your best guess why.
+- Upload your notebook to your fork as `notebooks/week4.ipynb` (download it from Kaggle, then on GitHub: Add file, Upload files)
