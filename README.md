@@ -18,6 +18,8 @@ Time: about 6 to 8 hours a week for the main tasks, plus optional extras. Comput
 
 Details: [week 1](weeks/week1.ipynb), [week 2](weeks/week2.md), [week 3](weeks/week3.md), [week 4](weeks/week4.md), [week 5](weeks/week5.md). Code for each week is added as the week starts.
 
+Midterm submission at the end of week 3: one file with your results so far, a few plots, a progress note and your week 4 model choice. Details in [week 3](weeks/week3.md).
+
 ## Getting started
 
 1. Fork this repo (Fork button, top right). Your work goes in your fork.

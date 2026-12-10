@@ -41,9 +41,16 @@ Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperato
 ## Submit
 - Upload your notebook to your fork as `notebooks/week3.ipynb` (download it from Kaggle, then on GitHub: Add file, Upload files)
 
-## Also this week: pick your week 4 model
+## Midterm submission (end of week 3)
 
-Read [week 4](week4.md) and choose a model. Write a one-paragraph proposal for it before week 4 starts.
+Deadline: [date]
+
+One file in your fork, `midterm.pdf` or `midterm.md`, with:
+
+1. A results table: baseline, CNN, U-Net and FNO, validation error per channel (pressure, velocity x, velocity y). No test-set numbers yet.
+2. Some pictures: prediction vs truth vs error for 2 or 3 samples, for your best model at least.
+3. A short progress note: what you have done, what is not working, what you still do not understand.
+4. Your week 4 model: which one you picked from [week 4](week4.md) (or your own idea), why you think it might do well, and roughly how you will build it.
 
 ## Optional
 

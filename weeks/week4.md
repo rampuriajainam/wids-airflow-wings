@@ -7,7 +7,7 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour train
 ## Rules (so everyone's results can be compared)
 
 - Everything in the [study protocol](../PROTOCOL.md): same data, split, metric and 1-hour T4 budget
-- Write a one-paragraph proposal before week 4 starts: which model, why you think it might do well, and roughly how you will build it
+- Your choice and the reason for it go in your midterm submission (see [week 3](week3.md))
 
 ## Watch
 
