@@ -7,7 +7,7 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour train
 ## Rules (so everyone's results can be compared)
 
 - Everything in the [study protocol](../PROTOCOL.md): same data, split, metric and 1-hour T4 budget
-- Bring a one-paragraph proposal to the week 3 meeting: which model, why you think it might do well, and roughly how you will build it
+- Write a one-paragraph proposal before week 4 starts: which model, why you think it might do well, and roughly how you will build it
 
 ## Suggested models
 

@@ -27,9 +27,8 @@ A report where the FNO loses to the U-Net is fine if you explain it.
 
 - Report (PDF or Google Doc)
 - Your code in a GitHub repo of yours (including your week 4 model)
-- Your notes (shown in the meeting, not submitted)
+- Your notes (for you, not submitted)
 - Your results CSV, added to the results folder by pull request
-- A 5-minute demo in the last group meeting
 
 ## Optional
 

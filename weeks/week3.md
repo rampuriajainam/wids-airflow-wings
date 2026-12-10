@@ -41,7 +41,7 @@ Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperato
 
 ## Also this week: pick your week 4 model
 
-Read [week 4](week4.md) and choose a model. Bring your choice (one paragraph) to the meeting.
+Read [week 4](week4.md) and choose a model. Write a one-paragraph proposal for it before week 4 starts.
 
 ## Optional
 

@@ -44,4 +44,4 @@ Optional:
 
 ## Stuck?
 
-Post in the group chat: what you expected, what happened, and the smallest code that shows it.
+Ask in the group: what you expected, what happened, and the smallest code that shows it.
