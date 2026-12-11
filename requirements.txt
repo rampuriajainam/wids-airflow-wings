@@ -1,5 +1,5 @@
 numpy
 torch
 matplotlib
-neuraloperator
+neuraloperator==2.0.0
 jupyter
