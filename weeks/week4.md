@@ -2,11 +2,11 @@
 
 Goal: this field is new and moving fast. This week you pick a model yourself and find out whether it beats the U-Net and the FNO.
 
-Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour training budget as everyone else.
+Follow the [study protocol](../PROTOCOL.md): same split, metric, training settings and time budget as everyone else.
 
 ## Rules (so everyone's results can be compared)
 
-- Everything in the [study protocol](../PROTOCOL.md): same data, split, metric and 1-hour T4 budget
+- Everything in the [study protocol](../PROTOCOL.md): same data, split, metric, training settings and time budget
 - Your choice and the reason for it go in your midterm submission (see [week 3](week3.md))
 
 ## Watch

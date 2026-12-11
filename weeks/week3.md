@@ -2,7 +2,7 @@
 
 Goal: train an FNO on the same data and compare it with your CNN and U-Net.
 
-Follow the [study protocol](../PROTOCOL.md): same split, metric and 1-hour training budget as everyone else.
+Follow the [study protocol](../PROTOCOL.md): same split, metric, training settings and time budget as everyone else.
 
 ## Watch
 
@@ -43,7 +43,7 @@ Use the [neuraloperator library](https://github.com/neuraloperator/neuraloperato
 
 ## Midterm submission (end of week 3)
 
-Deadline: [date]
+Deadline: end of week 3, exact date announced in the group
 
 One file in your fork, `midterm.pdf` or `midterm.md`, with:
 

@@ -8,7 +8,7 @@ Goal: find out which model works best on wing shapes it never saw, and write it 
 2. Compare validation error with test error for each model. Which one gets worse the most?
 3. Plot the 3 worst test predictions of your best model. What is special about those wings?
 4. Run every model on inputs downsampled to 64 by 64. The FNO is supposed to handle a different grid size better. Does your result agree? Say what you did for the CNN and U-Net.
-5. Time one forward pass of each model on the GPU and compare with the hours a CFD run takes.
+5. Time one forward pass of each model on the GPU and compare with the minutes a CFD run takes.
 6. Train your final models with seeds 0, 1 and 2 if you have not already, and fill in your results CSV as described in the [study protocol](../PROTOCOL.md).
 7. Write the report.
 

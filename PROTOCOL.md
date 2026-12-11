@@ -15,8 +15,9 @@ If you break a rule on purpose (for an experiment), say so clearly next to that 
 - Output: pressure, velocity x, velocity y, 3 by 128 by 128
 
 **Training**
-- At most 1 hour of training on a single Kaggle T4 per run
-- Optimiser, learning rate, batch size and loss are your choice, but write them down
+- The same settings for every model: Adam, learning rate 1e-3 with cosine decay to 1e-5, batch size 32, L1 loss on fluid pixels only
+- The same time budget for every run on a single Kaggle T4: `BUDGET_MINUTES` in the notebooks
+- For your week 4 model, keep these settings unless changing them is the point of your experiment. Then say so in `notes`
 - Pick your final checkpoint using the validation set only
 
 **The test set**
